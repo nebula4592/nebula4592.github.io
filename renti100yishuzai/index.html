@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人体100艺术_人体艺术赏析_人体美学摄影</title>
+<meta name="description" content="人体100艺术是面向大众的人体艺术赏析平台，汇集人体美学摄影、人体绘画与雕塑作品解析，提供展览资讯与艺术评论。">
+<meta name="keywords" content="人体100艺术,人体艺术,人体美学,艺术摄影,人体绘画,雕塑艺术">
+<meta name="author" content="人体100艺术">
+<link rel="canonical" href="https://www.renti100art.example/">
+<meta property="og:title" content="人体100艺术_人体艺术赏析_人体美学摄影">
+<meta property="og:description" content="人体100艺术汇集人体美学摄影、人体绘画与雕塑作品解析，提供展览资讯与艺术评论。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人体100艺术",
+  "url": "https://www.renti100art.example/",
+  "description": "人体100艺术是面向大众的人体艺术赏析平台，汇集人体美学摄影、人体绘画与雕塑作品解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人体100艺术",
+    "logo": "https://www.renti100art.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1f4e5f;
+  --main-2:#2f6f80;
+  --accent:#c0784a;
+  --ink:#20262b;
+  --muted:#5d6a73;
+  --line:#dce3e7;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:700;letter-spacing:.04em;color:var(--main);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);color:var(--main);
+  font-size:.95rem;padding:.35rem .8rem;border-radius:8px;cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,.btn:focus-visible,button:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;
+}
+.main-nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  font-size:.95rem;color:var(--muted);padding:.3rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a.active{color:var(--main);border-color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(115deg,rgba(31,78,95,.92),rgba(192,120,74,.82)),
+    url("https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1600&q=70") center/cover;
+  padding:6rem 0 5rem;
+}
+.hero h1{font-size:clamp(1.8rem,5vw,3rem);margin:0 0 1rem;line-height:1.3;letter-spacing:.02em}
+.hero p{max-width:46rem;font-size:1.05rem;color:rgba(255,255,255,.92);margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);background:#a9663d}
+.btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.28)}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,3.2vw,2rem);color:var(--main);margin:0 0 .5rem;letter-spacing:.02em;
+}
+.section-head p{color:var(--muted);margin:0;max-width:52rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;font-weight:700;
+}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,78,95,.16)}
+.card figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:#e6ecee}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--ink)}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--main-2);background:#eaf1f3;
+  border-radius:999px;padding:.12rem .7rem;margin-right:.4rem;
+}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.4rem}
+.act{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.act:hover{border-color:var(--main-2);color:var(--main)}
+.act.on{background:var(--main);border-color:var(--main);color:#fff}
+.act.liked{background:#c0784a;border-color:#c0784a;color:#fff}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;flex:1 1 240px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-right:none;
+  border-radius:10px 0 0 10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--main-2)}
+.search-box button{
+  border:1px solid var(--main);background:var(--main);color:#fff;
+  padding:0 1.1rem;border-radius:0 10px 10px 0;cursor:pointer;font-size:.9rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.result-hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem;min-height:1.4em}
+
+/* article / essay */
+.essay{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow)}
+.essay h3{color:var(--main);margin:1.6rem 0 .5rem;font-size:1.15rem}
+.essay h3:first-child{margin-top:0}
+.essay p{color:#3b464e;margin:0 0 1rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fbf6f2;padding:1rem 1.2rem;border-radius:0 10px 10px 0;
+  color:#6a5342;margin:1.2rem 0;font-style:italic;
+}
+
+/* stats */
+.stats{background:linear-gradient(135deg,var(--main),#12333f);color:#fff}
+.stats .grid{gap:1rem}
+.stat{text-align:center;padding:1.4rem .8rem;background:rgba(255,255,255,.07);border-radius:var(--radius)}
+.stat b{display:block;font-size:clamp(1.6rem,4vw,2.4rem);color:#f3d9c4;line-height:1.2}
+.stat span{font-size:.9rem;color:rgba(255,255,255,.8)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:380px}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:1rem 1.2rem;transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-left-color:var(--main);transform:translateX(3px)}
+.news-list time{font-size:.8rem;color:var(--accent);display:block;margin-bottom:.2rem}
+.news-list strong{display:block;color:var(--ink);margin-bottom:.25rem}
+.news-list span{font-size:.9rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#14313c;color:#c7d6dc;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer a{color:#c7d6dc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9cb2ba;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#14313c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,45,56,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem;color:var(--main)}
+.modal p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.94rem;resize:vertical;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,78,95,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--main-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:5rem 0 4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 4%}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:none}
+  .main-nav a{display:block;padding:.75rem .2rem;border-bottom:none}
+  .header-inner{position:relative}
+  .g3,.g2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .essay{padding:1.3rem}
+  .hero{padding:4rem 0 3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>人体100艺术</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#aesthetics">美学解析</a></li>
+        <li><a href="#news">艺术资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <span class="eyebrow">RENTI 100 ART</span>
+      <h1>人体100艺术：在光影与线条之间读懂人体之美</h1>
+      <p>人体100艺术是一个专注人体美学与艺术表达的中文平台，围绕人体艺术摄影、人体绘画、雕塑与当代装置，记录创作者对人体比例、体态韵律与情感张力的持续探索。我们坚持以审美的眼光而非猎奇的视角，呈现每一件作品背后的构图逻辑与文化语境。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览精选作品</a>
+        <a class="btn btn-ghost" href="#aesthetics">阅读美学解析</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>关于人体100艺术</h2>
+        <p>我们相信人体是艺术史上最古老的母题之一。从古典雕塑的比例法则，到当代摄影对身体边界的追问，人体艺术始终在变化，也始终指向同一个问题：人如何看待自己。</p>
+      </div>
+      <div class="grid g2">
+        <article class="essay">
+          <h3>平台的出发点</h3>
+          <p>人体100艺术成立于对“观看”的反思。我们整理并呈现一百组具有代表性的人体艺术作品，从早期古典素描到当代观念摄影，用统一的审美尺度去做解读，而不是用单一的道德标准去评判。每一件作品都配有创作背景、光线分析与构图说明，帮助读者理解画面中身体与空间、时间之间的关系。</p>
+          <h3>我们的工作方式</h3>
+          <p>编辑团队与策展人、摄影师、雕塑家保持长期沟通，定期更新作品库。我们更看重作品的可讨论性：一件作品为什么这样取景，为什么选择侧逆光，为什么把身体放在画面的三分之一处，这些问题往往比作品本身更能说明创作者的意图。</p>
+          <div class="quote">人体艺术的价值不在于展示身体，而在于让人重新认识身体与自我、身体与空间的关系。</div>
+        </article>
+        <article class="essay">
+          <h3>内容与栏目</h3>
+          <p>平台内容分为作品赏析、美学解析、艺术资讯与策展观察四大板块。作品赏析聚焦视觉语言；美学解析讨论比例、光影、材质与情绪；艺术资讯追踪国内外展览与出版动态；策展观察则从展览现场出发，记录人体主题在当代艺术语境中的位置变化。</p>
+          <h3>面向的读者</h3>
+          <p>无论你是学习美术的学生、从事视觉创作的从业者，还是单纯对人体美学抱有好奇的普通读者，都能在这里找到适合阅读的深度内容。我们尽量用平实的语言解释专业概念，让学术讨论不再高不可攀。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter + search -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>精选人体艺术作品</h2>
+        <p>以下作品覆盖摄影、绘画与雕塑三种媒介。你可以使用关键词搜索或标签筛选，快速定位感兴趣的人体艺术方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品、作者或标签" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="摄影">摄影</button>
+          <button class="chip" data-tag="绘画">绘画</button>
+          <button class="chip" data-tag="雕塑">雕塑</button>
+          <button class="chip" data-tag="光影">光影</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 件作品</p>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tags="摄影 光影" data-text="晨曦侧光 青瓷质感 林浅 人体摄影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=800&q=70" alt="人体艺术摄影作品《晨光侧影》中的肩颈曲线与柔和侧光">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">摄影</span><span class="tag">光影</span></div>
+            <h3>晨光侧影</h3>
+            <p>摄影师林浅在日出后十分钟完成拍摄，侧逆光勾出肩颈轮廓，明暗交界线成为画面的主体语言。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="42">♡ 42</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="晨光侧影 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="绘画 光影" data-text="素描 比例 苏眠 人体素描">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="人体素描绘画作品《七头身练习》中的比例结构线与明暗调子">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">绘画</span><span class="tag">光影</span></div>
+            <h3>七头身练习</h3>
+            <p>画家苏眠以古典比例法为基础，用炭笔反复推敲体重分布与脊柱曲线，呈现稳定而富有呼吸感的姿态。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="37">♡ 37</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="七头身练习 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="雕塑 材质" data-text="白瓷 体块 陈砚 人体雕塑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544413660-299165566b1d?auto=format&fit=crop&w=800&q=70" alt="人体雕塑作品《白瓷体块》中柔和转折的大理石体面">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">雕塑</span></div>
+            <h3>白瓷体块</h3>
+            <p>雕塑家陈砚将人体简化为三个主要体块，削弱细节、强化体积，让观者的注意力回到形体本身。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="28">♡ 28</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="白瓷体块 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="摄影" data-text="水面 倒影 何屿 人体摄影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="人体艺术摄影作品《水面之上》里身体与水波的倒影关系">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">摄影</span></div>
+            <h3>水面之上</h3>
+            <p>摄影师何屿利用水面反射制造上下对称构图，身体的曲线与波纹的节奏相互呼应，形成安静的张力。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="51">♡ 51</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="水面之上 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="绘画 光影" data-text="水彩 色温 顾青 人体水彩">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="人体水彩绘画作品《色温边缘》中冷暖交融的晕染效果">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">绘画</span><span class="tag">光影</span></div>
+            <h3>色温边缘</h3>
+            <p>画家顾青尝试用冷暖两套色温处理同一段身体轮廓，让形体在色彩的过渡中出现微妙的“呼吸感”。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="19">♡ 19</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="色温边缘 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="雕塑" data-text="青铜 动态 沈流 人体雕塑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="人体雕塑作品《旋转》中青铜材质的动态扭转姿态">
+          </figure>
+          <div class="card-body">
+            <div><span class="tag">雕塑</span></div>
+            <h3>旋转</h3>
+            <p>雕塑家沈流以螺旋构图组织形体，观众绕行作品时，身体的朝向不断变化，静态雕塑因而显出时间感。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="33">♡ 33</button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-copy="旋转 - 人体100艺术">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="wrap">
+      <div class="section-head" style="color:#fff">
+        <span class="eyebrow" style="color:#f3d9c4">Data</span>
+        <h2 style="color:#fff">人体100艺术的积累</h2>
+        <p style="color:rgba(255,255,255,.8)">持续更新的人体艺术资料库，记录每一次观看与讨论。</p>
+      </div>
+      <div class="grid g3">
+        <div class="stat"><b>100+</b><span>精选赏析作品</span></div>
+        <div class="stat"><b>36</b><span>合作艺术家与摄影师</span></div>
+        <div class="stat"><b>12</b><span>年度专题策划</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aesthetics -->
+  <section id="aesthetics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Aesthetics</span>
+        <h2>人体美学的三个观看维度</h2>
+        <p>理解人体艺术，可以从比例、光影与情绪三个维度入手。它们彼此交织，共同决定了一件作品能否真正打动人。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="人体艺术中关于比例与结构的美学示意影像">
+          </figure>
+          <div class="card-body">
+            <h3>比例：结构的秩序</h3>
+            <p>从古希腊雕塑到文艺复兴素描，人体比例一直是造型的起点。现代创作虽然不再拘泥于固定的头身比，但比例关系依然是画面稳定感的基础。理解重心线、骨盆倾斜与肩线夹角，能帮助观者判断一幅人体作品是否“站得住”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516880711640-ef7aea4b0c7d?auto=format&fit=crop&w=800&q=70" alt="人体艺术摄影中侧光营造的明暗交界线效果">
+          </figure>
+          <div class="card-body">
+            <h3>光影：体积的语言</h3>
+            <p>光决定体积如何被看见。侧光强调轮廓与起伏，顶光压缩空间，逆光则让身体成为剪影。在人体艺术中，光不只是照明工具，更是塑造情绪的手段——明暗交界的锐利或柔和，往往直接决定画面的心理温度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=70" alt="人体艺术装置中身体姿态与情绪表达的现场影像">
+          </figure>
+          <div class="card-body">
+            <h3>情绪：身体之外的表达</h3>
+            <p>身体的姿态天然携带情绪：收拢对应内省，舒展对应开放，扭转对应张力。优秀的人体艺术作品会让姿态与画面氛围形成呼应，让观者在看到形体的同时，感受到一种难以言说的情绪流动。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2>人体艺术资讯与展览动态</h2>
+        <p>记录国内外人体主题展览、作品集出版与学术讨论的最新动向，为关注人体艺术的读者提供持续参考。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <strong>年度人体艺术联展“形与静”开幕</strong>
+          <span>联展汇聚十八位亚洲创作者，涵盖摄影、绘画与雕塑媒介，探讨静态媒介如何呈现身体的动态感受。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <strong>《人体100艺术》线上档案新增三十组作品</strong>
+          <span>新增作品以当代光影实验为主，编辑团队同步补充了创作背景与构图分析文字。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <strong>专题讲座：古典比例法在当代绘画中的转译</strong>
+          <span>主讲人围绕头身比演变展开，结合具体作品说明比例规则如何被现代创作者重新书写。</span>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <strong>青年摄影团体发布人体美学系列图集</strong>
+          <span>系列图集以自然光为核心方法，强调低干预、低修饰的拍摄理念，强调身体与环境的自然关系。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于人体100艺术的阅读、作品收录与内容更新，常见疑问集中在这里。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">人体100艺术主要收录哪些媒介的作品？</button>
+          <div class="faq-a"><p>平台以人体艺术摄影、人体绘画与人体雕塑三大媒介为主，同时关注相关装置与影像作品。每类作品都会配套构图分析、光线说明与创作背景解读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何理解人体艺术与普通人体摄影的区别？</button>
+          <div class="faq-a"><p>人体艺术更强调造型语言与观念表达，关注比例、光影、材质与情绪的相互关系；普通摄影则更倾向于记录与展示。平台在赏析中会着重说明作品的创作意图与视觉逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品赏析多久更新一次？</button>
+          <div class="faq-a"><p>平台通常每月更新两到三次作品赏析，专题策划则按季度推出。所有更新都会在艺术资讯栏目同步发布提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以向平台推荐作品或投稿吗？</button>
+          <div class="faq-a"><p>可以。点击页面右下方的“投稿”入口，填写作品名称、媒介与简介即可。编辑团队会在收到后七个工作日内给出反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台对作品内容有哪些基本要求？</button>
+          <div class="faq-a"><p>作品需具备明确的创作意图与视觉完整性，符合作品为静物与艺术造型的基本要求。平台只收录以审美与艺术表达为目的的创作，并会结合艺术语境进行解读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap" style="text-align:center">
+      <span class="eyebrow">Join</span>
+      <h2 style="color:var(--main);margin:.2rem 0 .8rem">分享你眼中的人体之美</h2>
+      <p style="color:var(--muted);max-width:40rem;margin:0 auto 1.4rem">无论是一件摄影作品、一幅素描，还是一段关于身体与空间的观察笔记，都欢迎提交给人体100艺术，与更多读者一起讨论。</p>
+      <button class="btn btn-primary" id="submitOpen">我要投稿</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>人体100艺术</h4>
+        <p style="font-size:.9rem;color:#a9c0c8;margin:0">专注人体美学与艺术表达的中文平台，用审美的视角呈现人体艺术摄影、绘画与雕塑作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#aesthetics">美学解析</a></li>
+          <li><a href="#news">艺术资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人体100艺术 · 人体艺术赏析平台</span>
+      <span>关键词：人体100艺术 · 人体艺术 · 人体美学</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请填写作品名称与简要说明，编辑团队将尽快查阅。</p>
+    <textarea id="submitText" placeholder="作品名称 / 媒介 / 创作说明"></textarea>
+    <div class="modal-actions">
+      <button class="act" id="submitCancel">取消</button>
+      <button class="btn btn-primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* likes */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('已复制作品链接'); })
+        .catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        showToast('已复制：' + text);
+      }
+    });
+  });
+
+  /* filter + search */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = (card.dataset.text || '') + ' ' + card.textContent;
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var matchText = q === '' || text.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = visible === 0 ? '没有找到匹配的作品，请尝试其他关键词' : '共 ' + visible + ' 件作品';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* submit modal */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('submitOpen').addEventListener('click', openModal);
+  document.getElementById('submitCancel').addEventListener('click', closeModal);
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var val = document.getElementById('submitText').value.trim();
+    if(!val){ showToast('请先填写作品信息'); return; }
+    closeModal();
+    document.getElementById('submitText').value = '';
+    showToast('投稿已提交，感谢分享');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* active nav highlight */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = ['about','works','aesthetics','news','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
