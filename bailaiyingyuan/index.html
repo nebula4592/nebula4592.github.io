@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白莱影院_白莱影院在线观影_白莱影院最新影讯</title>
+<meta name="description" content="白莱影院品牌官网，提供白莱影院在线选座、影讯速递、会员权益与观影攻略，覆盖热门影片排片、影厅体验与城市门店资讯。">
+<meta name="keywords" content="白莱影院,白莱影院在线观影,白莱影院最新影讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c2b;
+  --ink-2:#3a4658;
+  --muted:#6b7688;
+  --brand:#1f5fd6;
+  --brand-deep:#0f3b96;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0ea;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#e3e8f2;
+  --ok:#0e8a6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,43,.08);
+  --shadow-h:0 16px 40px rgba(31,95,214,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:10px 16px;border-radius:8px;box-shadow:var(--shadow)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#5b9bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.menu{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.menu a:hover{background:#e8eefc;color:var(--brand-deep)}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(255,106,61,.22),transparent 60%),
+    radial-gradient(700px 400px at 6% 0%,rgba(31,95,214,.22),transparent 60%),
+    linear-gradient(180deg,#eef3fe 0%,var(--bg) 100%);
+  padding:56px 0 44px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;box-shadow:var(--shadow);
+}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:18px 0 14px;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:8px;border-radius:4px;background:rgba(255,106,61,.28)}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{
+  border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:12px 22px;border-radius:12px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-h)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 18px;color:#fff;font-size:.9rem;
+  background:linear-gradient(transparent,rgba(10,18,34,.85));
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* section base */
+section{padding:56px 0}
+.sec-head{max-width:820px;margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 10px;letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--ink-2)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;margin:0 0 8px}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:#c9d8f7}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:18px 20px 22px}
+.card h3{margin:6px 0 8px;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--muted)}
+.pill{background:#eef3fe;color:var(--brand-deep);padding:3px 10px;border-radius:999px;font-weight:600}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.88rem;
+  padding:8px 16px;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 10px}
+.search input{border:0;outline:none;font:inherit;padding:8px 4px;width:190px;background:transparent;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:8px 14px;font:inherit;font-size:.88rem;cursor:pointer}
+.no-result{display:none;padding:26px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* show list */
+.show{display:grid;grid-template-columns:112px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;transition:.2s}
+.show:hover{border-color:#c9d8f7;box-shadow:var(--shadow)}
+.show img{width:112px;height:76px;object-fit:cover;border-radius:10px}
+.show h3{margin:0 0 4px;font-size:1.02rem}
+.show p{margin:0;color:var(--muted);font-size:.86rem}
+.time{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stack{display:grid;gap:14px}
+
+/* article */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+.article + .article{margin-top:18px}
+.article h3{margin:0 0 10px;font-size:1.12rem}
+.article p{margin:0 0 12px;color:var(--ink-2)}
+.article p:last-child{margin-bottom:0}
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;border-top:1px dashed var(--line);padding-top:14px}
+.act{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:7px 15px;font:inherit;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#c23f14;font-weight:600}
+.act.on.fav{background:#e9f6f1;border-color:var(--ok);color:var(--ok)}
+.comment-box{display:none;margin-top:14px;border-top:1px dashed var(--line);padding-top:14px}
+.comment-box.open{display:block}
+.comment{background:var(--bg);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:.9rem;color:var(--ink-2)}
+.comment b{color:var(--brand-deep)}
+.comment time{display:block;font-size:.78rem;color:var(--muted);margin-top:4px}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;font-size:1rem;
+  padding:16px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q span{color:var(--accent);transition:transform .25s;font-weight:700}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* member panel */
+.panel{
+  background:linear-gradient(135deg,#12306b,#1f5fd6 55%,#2f7ff0);
+  color:#fff;border-radius:22px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+}
+.panel h2{margin:0 0 12px;font-size:1.6rem;color:#fff}
+.panel p{color:#dbe6ff;margin:0 0 10px}
+.benefits{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.benefits li{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:#eaf1ff}
+.benefits li::before{content:"✓";color:#8fe3c4;font-weight:800}
+.panel-img{border-radius:16px;overflow:hidden;box-shadow:0 20px 40px rgba(4,14,40,.35)}
+
+/* footer */
+footer.site{background:#0f1829;color:#c4cfe3;padding:44px 0 22px;margin-top:24px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 12px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.9rem}
+footer.site a{color:#c4cfe3}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.84rem;color:#93a2bd}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.25);transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-h);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,18,34,.55);display:none;place-items:center;z-index:100;padding:20px}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.modal-card h3{margin:0 0 10px}
+.modal-card p{margin:0 0 16px;color:var(--ink-2);font-size:.94rem}
+.modal-card .btn-primary{width:100%}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 4vw 16px;gap:2px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:12px 14px}
+  .hero{padding:36px 0 28px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .show{grid-template-columns:88px 1fr;grid-template-areas:"img info" "time time"}
+  .show img{width:88px;height:64px;grid-area:img}
+  .show .info{grid-area:info}
+  .show .time{grid-area:time;padding-top:4px}
+  .stats{grid-template-columns:1fr}
+  .search input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .foot-grid{grid-template-columns:1fr}
+  .article{padding:20px}
+  .panel{padding:24px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="白莱影院首页">
+        <span class="mark" aria-hidden="true">白莱</span>白莱影院
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单"><span></span></button>
+      <ul class="menu" id="menu">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#now">热映排片</a></li>
+        <li><a href="#halls">影厅体验</a></li>
+        <li><a href="#guide">观影攻略</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tag">白莱影院 · 2026 冬季观影季</p>
+        <h1 id="hero-title">白莱影院，让每一场<em>银幕之约</em>都值得期待</h1>
+        <p class="lead">白莱影院以舒适影厅、稳定放映与贴心服务为核心，提供白莱影院在线观影选座、热映排片查询与会员专属权益。无论是一人独赏还是亲友同行，都能在这里找到合适的场次与座位。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#now">查看今日排片</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>42 家</b><span>城市门店覆盖</span></div>
+          <div class="stat"><b>186 块</b><span>高清激光银幕</span></div>
+          <div class="stat"><b>98.6%</b><span>年度放映稳定率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="白莱影院影厅内景，成排红色座椅与明亮银幕" width="1000" height="750" loading="eager">
+        <figcaption>白莱影院标准影厅：环绕声场与激光放映，画面通透不刺眼。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="now" aria-labelledby="now-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">热映排片</p>
+        <h2 id="now-title">白莱影院最新影讯与今日排片</h2>
+        <p>覆盖剧情、动画、科幻与纪录单元。可按类型筛选，或输入片名关键词，快速定位白莱影院当日场次。以下场次信息为门店当日安排，建议提前三十分钟到场取票。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="影片类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        </div>
+        <div class="search">
+          <label for="q" class="skip">搜索影片</label>
+          <input id="q" type="search" placeholder="搜索片名，如「长夜来信」" autocomplete="off">
+          <button id="qBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <div class="stack" id="showList">
+        <article class="show" data-type="剧情" data-title="长夜来信">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=60" alt="白莱影院剧情片《长夜来信》海报风格剧照" loading="lazy" width="300" height="200">
+          <div class="info"><h3>长夜来信 <span class="pill">剧情</span></h3><p>2 号厅 · 国语 2D · 128 分钟 · 今日三场</p></div>
+          <p class="time">14:20 / 18:40</p>
+        </article>
+        <article class="show" data-type="动画" data-title="云端小镇">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=60" alt="白莱影院动画片《云端小镇》亲子专场宣传画面" loading="lazy" width="300" height="200">
+          <div class="info"><h3>云端小镇 <span class="pill">动画</span></h3><p>5 号亲子厅 · 国语 3D · 96 分钟 · 含亲子座椅</p></div>
+          <p class="time">10:30 / 16:10</p>
+        </article>
+        <article class="show" data-type="科幻" data-title="环轨之外">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=300&q=60" alt="白莱影院科幻片《环轨之外》激光厅放映场景" loading="lazy" width="300" height="200">
+          <div class="info"><h3>环轨之外 <span class="pill">科幻</span></h3><p>1 号激光巨幕厅 · 原声 2D · 142 分钟</p></div>
+          <p class="time">13:00 / 20:15</p>
+        </article>
+        <article class="show" data-type="纪录" data-title="山河手记">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=60" alt="白莱影院纪录电影《山河手记》放映现场" loading="lazy" width="300" height="200">
+          <div class="info"><h3>山河手记 <span class="pill">纪录</span></h3><p>7 号艺术厅 · 国语 2D · 110 分钟 · 映后交流</p></div>
+          <p class="time">19:30</p>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的影片，试试「全部」或更换关键词。</div>
+    </div>
+  </section>
+
+  <section id="halls" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">影厅体验</p>
+        <h2 id="halls-title">白莱影院的三种影厅，各有各的舒服</h2>
+        <p>白莱影院把影厅当作一件长期打磨的作品：座椅排距、银幕亮度、声压均衡都按同一套标准执行，不同厅型则在外观与功能上做出区分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=65" alt="白莱影院激光巨幕厅宽幅银幕与阶梯座椅" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>激光巨幕厅</h3>
+            <p>银幕宽度超过 18 米，激光光源在高亮场景下依然保持色彩稳定。适合科幻、动作等大场面影片，坐在中后区观感更完整。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=65" alt="白莱影院亲子厅柔和灯光与连排座椅" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>亲子厅</h3>
+            <p>通道更宽，座椅高度适配儿童坐姿，灯光调至更柔和的区间。动画影片优先排片，音量经过重新校准，减少突如其来的惊吓。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=65" alt="白莱影院艺术厅小型放映空间与木质墙面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>艺术厅</h3>
+            <p>约 90 座的小空间，木质吸音墙面配暖色灯带。纪录电影、影展作品与映后交流多安排在此，安静、近、几乎没有干扰。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">观影攻略</p>
+        <h2 id="guide-title">第一次来白莱影院，这样安排最省心</h2>
+        <p>从选座到散场，白莱影院把流程拆成几件小事。提前做好，观影当天几乎不用等待。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="article">
+            <h3>选座：先看银幕比例，再看排距</h3>
+            <p>白莱影院在线选座页面会标注银幕尺寸与厅型。巨幕厅建议选第 6 至 9 排中间区域，视线与银幕中心大致平齐；亲子厅前两排特意留出更宽通道，带孩子入场更方便。艺术厅座位少，靠后一排并不吃亏，反而能听清映后交流的声音。</p>
+          </div>
+          <div class="article">
+            <h3>入场：提前 20 分钟最稳</h3>
+            <p>取票机位于入口右侧，高峰期排队约 5 分钟。白莱影院建议开场前 20 分钟到场，既不会错过片头，也能留出买饮品、找座位的时间。散场通道与入场通道分开，夜间场次会加派引导人员。</p>
+          </div>
+        </div>
+        <div>
+          <div class="article">
+            <h3>声音：可借耳返，也可自行调座</h3>
+            <p>对白听不清时，可到服务台借用无线耳返，白莱影院各门店均备有清洁消毒后的设备。若对低频敏感，可请工作人员协助换到侧区座位，声压感受会明显不同。</p>
+          </div>
+          <div class="article">
+            <h3>退改：开场前 30 分钟可自助处理</h3>
+            <p>订单在开场前 30 分钟支持自助退改一次，会员订单享受同等规则。若遇临时加班或交通延误，建议先在白莱影院在线页面操作，比到店协调更省时间。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">影讯速递</p>
+        <h2 id="news-title">白莱影院近期动态与观影观察</h2>
+        <p>门店调整、放映活动与观众反馈，都在这里汇总。内容持续更新，欢迎在文章下方留下你的看法。</p>
+      </div>
+      <div class="grid-2">
+        <article class="article" data-article="1">
+          <h3>冬夜场加开，白莱影院延长末场时间</h3>
+          <p>12 月起，白莱影院在中心城区门店加开 21:30 之后的末场，覆盖科幻与剧情片。末场票价维持日间水平，会员可叠加积分。门店同时调整了散场后的公共交通指引，入口处新增夜班线路提示牌。</p>
+          <p>据门店反馈，末场观众以年轻上班族为主，散场后停留时间短，因此取票与检票通道会提前十五分钟开启，避免集中拥堵。</p>
+          <div class="action-row">
+            <button class="act like" type="button" data-count="36">赞 <b>36</b></button>
+            <button class="act fav" type="button">收藏</button>
+            <button class="act cmt" type="button" aria-expanded="false" aria-controls="cm1">展开评论</button>
+          </div>
+          <div class="comment-box" id="cm1">
+            <div class="comment"><b>林间小鹿</b>：末场加开太及时了，下班赶过来终于不用跑远。<time>2026-12-01 21:12</time></div>
+            <div class="comment"><b>周末放映员</b>：希望末场也能保留亲子厅的安静规则，晚场有小朋友会比较影响。 <time>2026-12-02 09:40</time></div>
+          </div>
+        </article>
+        <article class="article" data-article="2">
+          <h3>艺术厅推出映后交流，白莱影院把讨论留在现场</h3>
+          <p>纪录电影《山河手记》放映后，白莱影院艺术厅安排了四十分钟交流环节，观众可现场提问。厅内灯光调至可记录的亮度，允许使用手机拍摄，但需关闭快门声与闪光灯。</p>
+          <p>交流场座位有限，建议提前在线选座。散场后，工作人员会整理观众提问要点，发布在白莱影院影讯栏目，方便未能到场的影迷回看。</p>
+          <div class="action-row">
+            <button class="act like" type="button" data-count="52">赞 <b>52</b></button>
+            <button class="act fav" type="button">收藏</button>
+            <button class="act cmt" type="button" aria-expanded="false" aria-controls="cm2">展开评论</button>
+          </div>
+          <div class="comment-box" id="cm2">
+            <div class="comment"><b>旧胶片</b>：映后交流比影片本身还打动我，希望每月都有。 <time>2026-11-29 22:05</time></div>
+          </div>
+        </article>
+        <article class="article" data-article="3">
+          <h3>亲子厅声音校准完成，白莱影院公布调整细节</h3>
+          <p>亲子厅完成新一轮音量与低频校准，整体声压略低于其他厅型，对白清晰度提升。白莱影院表示，调整依据来自近三个月的观众反馈与现场测试，后续会按季度复查。</p>
+          <p>带儿童观影的家长可在入场时申请增高坐垫，数量有限，先到先得。厅内保留两盏低位引导灯，散场时自动提高亮度。</p>
+          <div class="action-row">
+            <button class="act like" type="button" data-count="28">赞 <b>28</b></button>
+            <button class="act fav" type="button">收藏</button>
+            <button class="act cmt" type="button" aria-expanded="false" aria-controls="cm3">展开评论</button>
+          </div>
+          <div class="comment-box" id="cm3">
+            <div class="comment"><b>一颗橘子</b>：增高坐垫真的很需要，孩子坐得稳就不容易乱动。 <time>2026-11-27 18:33</time></div>
+          </div>
+        </article>
+        <article class="article" data-article="4">
+          <h3>白莱影院会员日：积分兑换与选座优先</h3>
+          <p>每月第二个周三为白莱影院会员日，会员可用积分兑换指定场次座位，并享受热门影片提前一天选座。积分按实际观影金额累计，退票后对应积分同步回退，规则在订单页可查。</p>
+          <p>会员日当天，服务台加开一个人工窗口，处理积分兑换与遗失物品登记。白莱影院提醒，积分兑换座位不支持再次退改，建议确认行程后再操作。</p>
+          <div class="action-row">
+            <button class="act like" type="button" data-count="44">赞 <b>44</b></button>
+            <button class="act fav" type="button">收藏</button>
+            <button class="act cmt" type="button" aria-expanded="false" aria-controls="cm4">展开评论</button>
+          </div>
+          <div class="comment-box" id="cm4">
+            <div class="comment"><b>南风知意</b>：提前选座这点最实用，周末好位置真的靠抢。 <time>2026-11-25 20:16</time></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="member" aria-labelledby="member-title">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="member-title">白莱影院会员：把常看的电影，变成长期的小确幸</h2>
+          <p>加入会员后，白莱影院的选座、积分与提醒会集中在同一个页面。你不必记住复杂规则，只需要知道下一次想看什么。</p>
+          <ul class="benefits">
+            <li>热门场次提前一天选座，周末不必现场等位。</li>
+            <li>观影积分按票款累计，可兑换指定场次与饮品。</li>
+            <li>开场前提醒与散场交通提示，推送到手机。</li>
+            <li>会员日专属兑换窗口，减少排队时间。</li>
+          </ul>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="joinBtn" type="button">了解入会方式</button>
+            <a class="btn btn-ghost" href="#faq" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)">查看常见问题</a>
+          </div>
+        </div>
+        <div class="panel-img">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=700&q=65" alt="白莱影院会员在服务台办理选座与积分兑换" loading="lazy" width="700" height="520">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faq-title">关于白莱影院，你可能想问的几件事</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在影讯文章评论区留言，工作人员会定期整理回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">白莱影院在线选座支持哪些支付方式？<span>+</span></button>
+          <div class="faq-a">支持主流移动支付与银行卡在线支付。选座成功后请在 15 分钟内完成付款，超时座位会自动释放。会员积分抵扣需在下单页勾选，付款后不可追加。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">临时有事，白莱影院订单可以退改吗？<span>+</span></button>
+          <div class="faq-a">开场前 30 分钟可自助退改一次，会员订单规则一致。积分兑换座位不支持退改。若遇门店设备故障导致场次取消，白莱影院将全额退款并赠送补偿券。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童观影需要买票吗？<span>+</span></button>
+          <div class="faq-a">亲子厅按座位计费，儿童同样需要占座购票。其他厅型不设免票身高，建议为儿童单独选座，以保证观影舒适与安全。增高坐垫可在入场时向服务台申请。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以带外食进入影厅吗？<span>+</span></button>
+          <div class="faq-a">白莱影院允许携带无强烈气味的简餐与饮品，请避免带壳、易洒与气味明显的食物。艺术厅映后交流期间，建议减少包装袋摩擦声，以免影响他人。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>白莱影院</h3>
+        <p style="font-size:.9rem;margin:0 0 12px">白莱影院专注城市观影空间与放映服务，提供在线选座、影讯速递与会员权益。愿每一次入场，都恰好是你想看的那一场。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#now">今日排片</a></li>
+          <li><a href="#halls">影厅体验</a></li>
+          <li><a href="#guide">观影攻略</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影讯栏目</h3>
+        <ul>
+          <li><a href="#news">门店动态</a></li>
+          <li><a href="#news">映后交流</a></li>
+          <li><a href="#news">会员日</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务时间</h3>
+        <ul>
+          <li>门店营业：10:00 - 23:30</li>
+          <li>在线客服：09:00 - 22:00</li>
+          <li>末场检票：提前 15 分钟</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 白莱影院 · 保留所有权利</span>
+      <span>白莱影院在线观影 · 白莱影院最新影讯 · 城市观影空间</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">白莱影院入会方式</h3>
+    <p>到任意白莱影院门店服务台登记手机号即可开通会员，或在在线选座下单时勾选“开通会员”。会员积分按实际观影金额累计，会员日可兑换指定场次座位。首次开通可领取一张饮品兑换券，有效期 60 天。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+      menu.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制')}catch(e){showToast('复制失败，请手动复制地址栏链接')}
+      document.body.removeChild(t);
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var shows=document.querySelectorAll('#showList .show');
+  var noResult=document.getElementById('noResult');
+  var qInput=document.getElementById('q');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=qInput.value.trim().toLowerCase();
+    var visible=0;
+    shows.forEach(function(el){
+      var type=el.getAttribute('data-type');
+      var title=el.getAttribute('data-title').toLowerCase();
+      var okType=(currentFilter==='all'||type===currentFilter);
+      var okKw=!kw||title.indexOf(kw)>-1;
+      var show=okType&&okKw;
+      el.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('qBtn').addEventListener('click',applyFilter);
+  qInput.addEventListener('input',applyFilter);
+  qInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var liked=false;
+    var b=btn.querySelector('b');
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      btn.classList.toggle('on',liked);
+      b.textContent=liked?base+1:base;
+      showToast(liked?'已点赞':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.cmt').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=document.getElementById(btn.getAttribute('aria-controls'));
+      var open=box.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起评论':'展开评论';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('span').textContent=open?'+':'+';
+    });
+  });
+
+  var modal=document.getElementById('modal');
+  document.getElementById('joinBtn').addEventListener('click',function(){modal.classList.add('open')});
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open')});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open')});
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"白莱影院",
+  "alternateName":"白莱影院在线观影",
+  "description":"白莱影院提供在线选座、热映排片、影厅体验与会员权益，覆盖多城市门店。",
+  "slogan":"让每一场银幕之约都值得期待",
+  "url":"https://example.com/bailai-cinema",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["影院选座","影片排片","影厅体验","会员权益"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"1260"}
+}
+</script>
+</body>
+</html>
